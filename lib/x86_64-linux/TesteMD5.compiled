@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="/usr/bin/fpc" Date="1729704584"/>
+  <Params Value="-MDelphi -Scghi -Cg -O1 -gw3 -gl -l -vewnhibq -Fi/home/jlopes/Desenvolvimento/Projetos/Pascal/MD5/lib/x86_64-linux -Fu/home/jlopes/Desenvolvimento/Projetos/Pascal/MD5/ -Fu/usr/share/lazarus/lcl/units/x86_64-linux/gtk2 -Fu/usr/share/lazarus/lcl/units/x86_64-linux -Fu/usr/share/lazarus/components/freetype/lib/x86_64-linux -Fu/usr/share/lazarus/components/lazutils/lib/x86_64-linux -Fu/usr/share/lazarus/packager/units/x86_64-linux -FU/home/jlopes/Desenvolvimento/Projetos/Pascal/MD5/lib/x86_64-linux/ -FE/home/jlopes/Desenvolvimento/Projetos/Pascal/MD5/ -o/home/jlopes/Desenvolvimento/Projetos/Pascal/MD5/TesteMD5 -dLCL -dLCLgtk2 TesteMD5.lpr"/>
+</CONFIG>
